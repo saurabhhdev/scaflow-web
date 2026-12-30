@@ -6,7 +6,7 @@ export const SITE_CONFIG = {
   interactiveCommand: 'npx create-scaflow',
   description:
     'Scaflow is a CLI toolkit for setting up full-stack projects without repetitive configuration.',
-  githubUrl: 'https://github.com/scaflow/create-scaflow',
+  githubUrl: 'https://github.com/saurabhhdev/create-scaflow',
   npmUrl: 'https://www.npmjs.com/package/create-scaflow',
   license: 'MIT',
 } as const;
