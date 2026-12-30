@@ -8,9 +8,16 @@ import { Footer } from '@/components/layout/footer';
 import { SITE_CONFIG } from '@/lib/constants';
 import './globals.css';
 
+const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL ??
+  (process.env.VERCEL_PROJECT_PRODUCTION_URL
+    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+    : 'https://scaflow.dev');
+
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: {
-    default: `${SITE_CONFIG.name} — Scaffold your next project in seconds`,
+    default: `${SITE_CONFIG.name} — Scaffold your stack, skip the setup`,
     template: `%s | ${SITE_CONFIG.name}`,
   },
   description: SITE_CONFIG.description,
@@ -29,9 +36,23 @@ export const metadata: Metadata = {
     'typescript',
   ],
   openGraph: {
-    title: `${SITE_CONFIG.name} — Scaffold your next project in seconds`,
+    title: `${SITE_CONFIG.name} — Scaffold your stack, skip the setup`,
     description: SITE_CONFIG.description,
     type: 'website',
+    images: [
+      {
+        url: '/preview.png',
+        width: 1248,
+        height: 805,
+        alt: `${SITE_CONFIG.name} — Scaffold your stack, skip the setup`,
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: `${SITE_CONFIG.name} — Scaffold your stack, skip the setup`,
+    description: SITE_CONFIG.description,
+    images: ['/preview.png'],
   },
 };
 

@@ -5,7 +5,7 @@ export const SITE_CONFIG = {
   installCommand: 'npx create-scaflow my-project',
   interactiveCommand: 'npx create-scaflow',
   description:
-    'Scaflow is a CLI toolkit for setting up full-stack projects without repetitive configuration.',
+    'Leave manual folder setup and config wiring behind. Pick your architecture in the terminal and get a ready-to-run workspace.',
   githubUrl: 'https://github.com/saurabhhdev/create-scaflow',
   npmUrl: 'https://www.npmjs.com/package/create-scaflow',
   license: 'MIT',

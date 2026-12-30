@@ -3,6 +3,7 @@
 import { useRef, useState } from 'react';
 import Link from 'next/link';
 import { Icon } from 'pix-icons-lib';
+import { PixIcon } from '@/components/icons/pix-icon';
 import { ScaflowLogo } from '@/components/icons/scaflow-logo';
 import { SITE_CONFIG } from '@/lib/constants';
 
@@ -101,7 +102,7 @@ export function Footer() {
           <p className="mono mb-3 text-[11px] uppercase tracking-wider text-text-muted">
             Connect
           </p>
-          <ul className="space-y-2 text-sm text-text-secondary">
+          <ul className="space-y-2.5 text-sm text-app-text/85">
             <li>
               <a
                 href={SITE_CONFIG.githubUrl}
@@ -109,13 +110,7 @@ export function Footer() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 transition-colors hover:text-accent"
               >
-                <Icon
-                  name="github"
-                  variant="mono"
-                  animated={false}
-                  color="currentColor"
-                  className="size-4"
-                />
+                <PixIcon name="github" className="size-[18px]" />
                 <span>GitHub</span>
               </a>
             </li>
@@ -131,7 +126,7 @@ export function Footer() {
                   variant="mono"
                   animated={false}
                   color="currentColor"
-                  className="size-4"
+                  className="size-[18px]"
                 />
                 <span>npm</span>
               </a>
@@ -148,7 +143,7 @@ export function Footer() {
                   variant="mono"
                   animated={false}
                   color="currentColor"
-                  className="size-4"
+                  className="size-[18px]"
                 />
                 <span>LinkedIn</span>
               </a>

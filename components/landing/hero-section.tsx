@@ -84,16 +84,9 @@ export function HeroSection() {
       </div>
 
       <div className="relative z-10 px-4 sm:px-6">
-        <p className="mono mx-auto inline-flex items-center gap-2 text-xs text-text-muted">
-          <span className="h-1.5 w-1.5 bg-accent" aria-hidden="true" />
-          <span>
-            {SITE_CONFIG.packageName} v{SITE_CONFIG.version} · open source
-          </span>
-        </p>
-
-        <h1 className="mx-auto mt-5 max-w-2xl text-3xl leading-[1.12] font-semibold tracking-tight text-app-text sm:text-5xl">
-          Scaffold your next project in{' '}
-          <span className="text-accent">seconds</span>.
+        <h1 className="mx-auto max-w-2xl text-3xl leading-[1.15] font-semibold tracking-tight text-app-text sm:text-5xl">
+          Scaffold your stack,
+          <span className="mt-1 block text-accent">skip the setup.</span>
         </h1>
 
         <p className="mx-auto mt-4 max-w-xl text-base leading-7 text-text-secondary sm:text-lg sm:leading-8">
