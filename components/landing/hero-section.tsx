@@ -28,32 +28,32 @@ const SCATTERED_STACK_LOGOS: Array<{
   {
     name: 'nextjs',
     variant: 'mono',
-    positionClass: 'top-6 left-8 -rotate-12',
+    positionClass: 'top-3 left-3 sm:top-6 sm:left-6 md:left-8 -rotate-12',
   },
   {
     name: 'react',
     variant: 'color',
-    positionClass: 'top-6 right-8 rotate-12',
+    positionClass: 'top-3 right-3 sm:top-6 sm:right-6 md:right-8 rotate-12',
   },
   {
     name: 'express',
     variant: 'mono',
-    positionClass: 'top-36 left-16 rotate-6',
+    positionClass: 'top-44 left-2 sm:top-36 sm:left-8 md:left-16 rotate-6',
   },
   {
     name: 'database',
     variant: 'color',
-    positionClass: 'top-36 right-16 -rotate-6',
+    positionClass: 'top-44 right-2 sm:top-36 sm:right-8 md:right-16 -rotate-6',
   },
   {
     name: 'typescript',
     variant: 'color',
-    positionClass: 'top-64 left-6 -rotate-6',
+    positionClass: 'bottom-20 left-3 sm:bottom-auto sm:top-64 sm:left-6 -rotate-6',
   },
   {
     name: 'tailwindcss',
     variant: 'color',
-    positionClass: 'top-64 right-6 rotate-6',
+    positionClass: 'bottom-20 right-3 sm:bottom-auto sm:top-64 sm:right-6 rotate-6',
   },
 ];
 
@@ -62,22 +62,22 @@ export function HeroSection() {
 
   return (
     <section className="relative overflow-hidden border-b border-app-border bg-app-bg pt-14 pb-10 text-center sm:pt-20 sm:pb-12">
-      {/* Symmetrically scattered stack logos, visible in both light and dark modes */}
+      {/* Symmetrically scattered stack logos, visible across mobile, tablet, and desktop */}
       <div
-        className="pointer-events-none absolute inset-0 z-0 hidden md:block"
+        className="pointer-events-none absolute inset-0 z-0"
         aria-hidden="true"
       >
         {SCATTERED_STACK_LOGOS.map((logo) => (
           <div
             key={logo.name}
-            className={`absolute text-app-text opacity-35 dark:opacity-40 ${logo.positionClass}`}
+            className={`absolute text-app-text opacity-20 sm:opacity-30 md:opacity-35 dark:opacity-25 sm:dark:opacity-35 md:dark:opacity-40 ${logo.positionClass}`}
           >
             <Icon
               name={logo.name}
               variant={logo.variant}
               animated={false}
               color="currentColor"
-              className="size-12 sm:size-14"
+              className="size-7 sm:size-11 md:size-14"
             />
           </div>
         ))}
