@@ -21,6 +21,7 @@ export function Footer() {
   });
 
   const handlePointerMove = (e: React.PointerEvent<HTMLDivElement>) => {
+    if (e.pointerType === 'touch') return;
     const rect = wordmarkRef.current?.getBoundingClientRect();
     if (!rect) return;
     setPointer({

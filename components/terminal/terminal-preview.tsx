@@ -139,7 +139,7 @@ export function TerminalPreview() {
             type="button"
             onClick={() => handlePresetChange(preset.id)}
             className={cn(
-              'mono cursor-pointer rounded-lg border border-dotted px-3 py-1.5 text-xs transition-colors',
+              'mono cursor-pointer rounded-lg border border-dotted px-2.5 py-1.5 text-[11px] transition-colors sm:px-3 sm:text-xs',
               presetId === preset.id
                 ? 'border-accent bg-accent-soft/40 font-medium text-app-text'
                 : 'border-app-border bg-surface text-text-secondary hover:border-accent hover:text-app-text'
@@ -151,21 +151,21 @@ export function TerminalPreview() {
       </div>
 
       <div className="overflow-hidden rounded-xl border border-dotted border-app-border bg-surface shadow-sm">
-        <div className="flex items-center justify-between border-b border-dotted border-app-border bg-surface-muted/70 px-4 py-2.5">
-          <div className="flex items-center gap-2">
-            <span className="h-2.5 w-2.5 rounded-full bg-app-border" />
-            <span className="h-2.5 w-2.5 rounded-full bg-app-border" />
-            <span className="h-2.5 w-2.5 rounded-full bg-app-border" />
-            <span className="mono ml-2 text-xs text-text-muted">
+        <div className="flex items-center justify-between gap-2 border-b border-dotted border-app-border bg-surface-muted/70 px-3 py-2.5 sm:px-4">
+          <div className="flex min-w-0 items-center gap-2">
+            <span className="h-2.5 w-2.5 shrink-0 rounded-full bg-app-border" />
+            <span className="h-2.5 w-2.5 shrink-0 rounded-full bg-app-border" />
+            <span className="h-2.5 w-2.5 shrink-0 rounded-full bg-app-border" />
+            <span className="mono ml-1 truncate text-[11px] text-text-muted sm:ml-2 sm:text-xs">
               zsh — create-scaflow
             </span>
           </div>
-          <span className="mono text-[11px] text-text-muted">
+          <span className="mono shrink-0 text-[11px] text-text-muted">
             step {visibleCount}/{activePreset.steps.length}
           </span>
         </div>
 
-        <div className="mono space-y-2 overflow-x-auto bg-[#050507] p-4 text-xs leading-relaxed text-zinc-200 sm:p-5 sm:text-sm">
+        <div className="mono min-h-[212px] space-y-2 overflow-x-auto bg-[#050507] p-3.5 text-[11px] leading-relaxed text-zinc-200 sm:min-h-[244px] sm:p-5 sm:text-sm">
           {activePreset.steps.slice(0, visibleCount).map((step, index) => {
             const text =
               index === 0 && isReplaying && visibleCount === 1

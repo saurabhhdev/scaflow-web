@@ -105,7 +105,7 @@ export function QuickStartSection() {
                 className="flex items-start justify-between gap-2"
               >
                 <div className="min-w-0">
-                  <p className="mono text-xs text-app-text sm:text-[13px]">
+                  <p className="mono break-words text-[11px] text-app-text sm:text-[13px]">
                     <span className="mr-1.5 text-accent">$</span>
                     {item.command}
                   </p>

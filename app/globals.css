@@ -52,6 +52,7 @@ html {
   color: var(--app-text);
   scroll-behavior: smooth;
   overflow-x: clip;
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
@@ -61,6 +62,14 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow-x: clip;
+}
+
+a,
+button,
+[role="button"],
+summary {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .mono {
@@ -137,13 +146,13 @@ body {
   mask-image: radial-gradient(ellipse 80% 70% at 50% 40%, #000 30%, transparent 100%);
 }
 
-/* Stack marquee animation */
+/* Stack marquee animation (GPU-composited) */
 @keyframes scaflow-marquee {
   from {
-    transform: translateX(0);
+    transform: translate3d(0, 0, 0);
   }
   to {
-    transform: translateX(-50%);
+    transform: translate3d(-50%, 0, 0);
   }
 }
 
@@ -167,11 +176,14 @@ body {
 .marquee-track {
   display: flex;
   width: max-content;
+  will-change: transform;
   animation: scaflow-marquee 18s linear infinite;
 }
 
-.marquee-container:hover .marquee-track {
-  animation-play-state: paused;
+@media (hover: hover) {
+  .marquee-container:hover .marquee-track {
+    animation-play-state: paused;
+  }
 }
 
 /* Subtle footer ambient blue glow */
@@ -181,7 +193,13 @@ body {
     color-mix(in srgb, var(--accent) 22%, transparent),
     transparent 70%
   );
-  filter: blur(28px);
+  filter: blur(20px);
+}
+
+@media (min-width: 640px) {
+  .footer-blue-glow {
+    filter: blur(28px);
+  }
 }
 
 @layer components {

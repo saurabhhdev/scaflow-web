@@ -28,32 +28,32 @@ const SCATTERED_STACK_LOGOS: Array<{
   {
     name: 'nextjs',
     variant: 'mono',
-    positionClass: 'top-6 left-8 -rotate-12',
+    positionClass: 'top-6 left-4 lg:left-8 -rotate-12',
   },
   {
     name: 'react',
     variant: 'color',
-    positionClass: 'top-6 right-8 rotate-12',
+    positionClass: 'top-6 right-4 lg:right-8 rotate-12',
   },
   {
     name: 'express',
     variant: 'mono',
-    positionClass: 'top-36 left-16 rotate-6',
+    positionClass: 'top-36 left-6 lg:left-16 rotate-6',
   },
   {
     name: 'database',
     variant: 'color',
-    positionClass: 'top-36 right-16 -rotate-6',
+    positionClass: 'top-36 right-6 lg:right-16 -rotate-6',
   },
   {
     name: 'typescript',
     variant: 'color',
-    positionClass: 'top-64 left-6 -rotate-6',
+    positionClass: 'top-64 left-3 lg:left-6 -rotate-6',
   },
   {
     name: 'tailwindcss',
     variant: 'color',
-    positionClass: 'top-64 right-6 rotate-6',
+    positionClass: 'top-64 right-3 lg:right-6 rotate-6',
   },
 ];
 
@@ -61,7 +61,7 @@ export function HeroSection() {
   const trackItems = [...MARQUEE_ITEMS, ...MARQUEE_ITEMS];
 
   return (
-    <section className="relative overflow-hidden border-b border-app-border bg-app-bg pt-14 pb-10 text-center sm:pt-20 sm:pb-12">
+    <section className="relative overflow-hidden border-b border-app-border bg-app-bg pt-10 pb-8 text-center sm:pt-20 sm:pb-12">
       {/* Symmetrically scattered stack logos, visible in both light and dark modes */}
       <div
         className="pointer-events-none absolute inset-0 z-0 hidden md:block"

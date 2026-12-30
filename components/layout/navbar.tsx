@@ -15,9 +15,9 @@ export function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   return (
-    <header className="sticky top-3 z-40 px-3 pt-3 pb-2 sm:px-6">
+    <header className="sticky top-2 z-40 px-2.5 pt-2.5 pb-2 sm:top-3 sm:px-6 sm:pt-3">
       <div className="mx-auto flex w-fit max-w-full flex-col items-center">
-        <div className="flex items-center gap-1 rounded-2xl border border-app-border bg-surface/95 p-1 shadow-[0_8px_24px_rgba(0,0,0,0.08)] backdrop-blur-md dark:shadow-[0_12px_32px_rgba(0,0,0,0.65)]">
+        <div className="flex items-center gap-1 rounded-2xl border border-app-border bg-surface/95 p-1 shadow-[0_8px_24px_rgba(0,0,0,0.08)] backdrop-blur-sm sm:backdrop-blur-md dark:shadow-[0_12px_32px_rgba(0,0,0,0.65)]">
           {/* Left accent brand mark tile */}
           <Link
             href="/"
